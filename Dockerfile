@@ -35,6 +35,7 @@ RUN set -x \
         tzdata \
         rename \
         gettext-base \
+        unzip \
         wine-stable \
         wine32 \
         wine64 \
